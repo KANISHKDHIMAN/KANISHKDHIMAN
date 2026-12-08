@@ -40,11 +40,34 @@ Responsive interfaces, interactive web experiences, dashboards and 3D animations
 
 Custom business logic, CRM functionality, admin panels and order management workflows.
 
+**Cloud Computing**
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=for-the-badge)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![GoDaddy](https://img.shields.io/badge/GoDaddy-1BDBDB?style=for-the-badge&logo=godaddy&logoColor=black)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![FTP/SFTP](https://img.shields.io/badge/FTP%2FSFTP-00599C?style=for-the-badge)
+
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
 Database-driven applications for client records, inventory, invoices and business operations.
+
+**Development Tools & Version Control**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 **Data formats**
 
@@ -57,10 +80,6 @@ Structured data exchange and application data handling.
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white) ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white) ![WPBakery](https://img.shields.io/badge/WPBakery-1565C0?style=for-the-badge) ![KC Builder](https://img.shields.io/badge/KC%20Builder-30363D?style=for-the-badge) ![VamTam](https://img.shields.io/badge/VamTam-30363D?style=for-the-badge)
 
 Business websites, e-commerce storefronts, product management and checkout experiences.
-
-**Development & delivery**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Responsive Design](https://img.shields.io/badge/Responsive%20Design-30363D?style=for-the-badge) ![UI Customization](https://img.shields.io/badge/UI%20Customization-30363D?style=for-the-badge) ![Web Performance](https://img.shields.io/badge/Web%20Performance-30363D?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 Project documentation, mobile-friendly layouts, client-specific customization and website performance optimization.
 
