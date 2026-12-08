@@ -112,25 +112,32 @@ A selection of projects developed for real business requirements.
 | **WordPress E-commerce** | Product management, shopping cart and checkout functionality. |
 | **Business Websites** | Responsive websites for businesses, hotels, institutes and professional portfolios. |
 
+
 ## 05 / AI & Agentic Development
 
-I use AI-assisted development tools for coding, debugging, refactoring and workflow automation.
+AI-assisted coding, debugging, application development and workflow automation.
 
-### AI Coding Tools
+### Agentic Coding Tools
 
 ![Cursor](https://img.shields.io/badge/Cursor-181717?style=for-the-badge&logo=cursor&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Windsurf](https://img.shields.io/badge/Windsurf-171717?style=for-the-badge&logo=windsurf&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-181717?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-### AI Assistants
+### AI Application Builders
+
+![Lovable](https://img.shields.io/badge/Lovable-FF4785?style=for-the-badge)
+![Bolt.new](https://img.shields.io/badge/Bolt.new-1389FD?style=for-the-badge)
+![v0](https://img.shields.io/badge/Vercel_v0-000000?style=for-the-badge)
+
+### AI Assistants & Automation
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-### Workflow Automation
-
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ## 06 / Professional Focus
